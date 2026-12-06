@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,467 · **Forks**: 621 · **Open issues**: 748 · **Contributors**: 196
+- **Stars**: 13,466 · **Forks**: 621 · **Open issues**: 748 · **Contributors**: 196
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 9 | 0 | 1 | 1 |
-| last60d | 2026-10-06 | 0 | 4 | 17 | 0 | 1 | 8 |
-| 90d | 2026-09-06 | 2 | 8 | 28 | 0 | 3 | 17 |
-| last180d | 2026-06-08 | 2 | 24 | 30 | 2 | 7 | 38 |
-| 360d | 2025-12-10 | 2 | 53 | 32 | 10 | 8 | 69 |
-| last720d | 2024-12-15 | 2 | 76 | 32 | 27 | 15 | 97 |
+| 30d | 2026-11-06 | 0 | 1 | 8 | 0 | 1 | 1 |
+| last60d | 2026-10-07 | 0 | 4 | 17 | 0 | 1 | 7 |
+| 90d | 2026-09-07 | 2 | 7 | 28 | 0 | 3 | 15 |
+| last180d | 2026-06-09 | 2 | 24 | 30 | 2 | 7 | 38 |
+| 360d | 2025-12-11 | 2 | 53 | 32 | 10 | 8 | 69 |
+| last720d | 2024-12-16 | 2 | 76 | 32 | 27 | 15 | 97 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:53:23Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:17:39Z._
