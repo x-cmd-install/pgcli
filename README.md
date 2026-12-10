@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,467 · **Forks**: 621 · **Open issues**: 748 · **Contributors**: 196
+- **Stars**: 13,468 · **Forks**: 621 · **Open issues**: 748 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 758 · **Open PRs**: 34 · **Closed issues**: 720 · **Open issues**: 28 · **Commits**: 2466
+- **Releases**: 2 · **Merged PRs**: 758 · **Open PRs**: 35 · **Closed issues**: 720 · **Open issues**: 28 · **Commits**: 2466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 1 | 7 | 0 | 1 | 1 |
-| last60d | 2026-10-10 | 0 | 4 | 17 | 0 | 1 | 7 |
-| 90d | 2026-09-10 | 2 | 6 | 26 | 0 | 3 | 15 |
-| last180d | 2026-06-12 | 2 | 24 | 30 | 2 | 7 | 38 |
-| 360d | 2025-12-14 | 2 | 53 | 32 | 10 | 8 | 69 |
-| last720d | 2024-12-19 | 2 | 76 | 32 | 27 | 15 | 97 |
+| 30d | 2026-11-10 | 0 | 1 | 7 | 0 | 1 | 1 |
+| last60d | 2026-10-11 | 0 | 4 | 18 | 0 | 1 | 7 |
+| 90d | 2026-09-11 | 2 | 6 | 26 | 0 | 2 | 15 |
+| last180d | 2026-06-13 | 2 | 24 | 31 | 2 | 7 | 38 |
+| 360d | 2025-12-15 | 2 | 53 | 33 | 10 | 8 | 69 |
+| last720d | 2024-12-20 | 2 | 76 | 33 | 27 | 15 | 97 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:45:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:10:48Z._
