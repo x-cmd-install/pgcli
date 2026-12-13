@@ -47,40 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,466 · **Forks**: 620 · **Open issues**: 748 · **Contributors**: 196
+- **Stars**: 13,466 · **Forks**: 621 · **Open issues**: 748 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 758 · **Open PRs**: 34 · **Closed issues**: 720 · **Open issues**: 28 · **Commits**: 2466
+- **Releases**: 2 · **Merged PRs**: 758 · **Open PRs**: 35 · **Closed issues**: 720 · **Open issues**: 28 · **Commits**: 2466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 7 | 0 | 1 | 1 |
-| last60d | 2026-10-13 | 0 | 4 | 18 | 0 | 1 | 7 |
-| 90d | 2026-09-13 | 2 | 6 | 25 | 0 | 2 | 15 |
-| last180d | 2026-06-15 | 2 | 24 | 30 | 2 | 7 | 38 |
-| 360d | 2025-12-17 | 2 | 53 | 32 | 10 | 8 | 69 |
-| last720d | 2024-12-22 | 2 | 76 | 32 | 27 | 15 | 97 |
-
-## Distribution status
-
-Reported by **93** distros on [repology.org](https://repology.org/project/pgcli). **30** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.7.1` | ✅ latest |
-| Debian 14 | `4.7.1` | ✅ latest |
-| Debian 13 | `4.3.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.4.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.0.1` | ⚠️ outdated |
-| Arch | `4.7.1` | ✅ latest |
-| Homebrew | `4.7.1` | ✅ latest |
-| Fedora rawhide | `4.7.1` | ✅ latest |
-| Nix unstable | `4.7.1` | ✅ latest |
-| Void | `4.7.1` | ✅ latest |
-| Alpine edge | `4.7.1` | ✅ latest |
+| 30d | 2026-11-13 | 0 | 1 | 7 | 0 | 1 | 1 |
+| last60d | 2026-10-14 | 0 | 3 | 18 | 0 | 1 | 6 |
+| 90d | 2026-09-14 | 2 | 6 | 25 | 0 | 2 | 8 |
+| last180d | 2026-06-16 | 2 | 24 | 31 | 2 | 7 | 38 |
+| 360d | 2025-12-18 | 2 | 53 | 33 | 10 | 8 | 65 |
+| last720d | 2024-12-23 | 2 | 76 | 33 | 27 | 15 | 97 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:11:59Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:16:38Z._
