@@ -14,12 +14,12 @@ x install pgcli
 
 ## Code insight
 
-Total: **14,840** lines of code across **92** files in the top 5 languages.
+Total: **14,955** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 12,195 | 697 | 2,691 | 76 |
-| ReStructuredText | 1,521 | 0 | 487 | 3 |
+| Python | 12,300 | 709 | 2,702 | 76 |
+| ReStructuredText | 1,531 | 0 | 487 | 3 |
 | Json | 631 | 0 | 0 | 1 |
 | Gherkin | 262 | 0 | 42 | 11 |
 | Toml | 114 | 10 | 13 | 1 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.7.1` (2026-09-20)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 13,466 · **Forks**: 622 · **Open issues**: 748 · **Contributors**: 196
+- **Stars**: 13,464 · **Forks**: 622 · **Open issues**: 748 · **Contributors**: 197
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 758 · **Open PRs**: 35 · **Closed issues**: 720 · **Open issues**: 28 · **Commits**: 2466
+- **Releases**: 2 · **Merged PRs**: 760 · **Open PRs**: 34 · **Closed issues**: 721 · **Open issues**: 27 · **Commits**: 2468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 1 | 7 | 0 | 1 | 1 |
-| last60d | 2026-10-15 | 0 | 3 | 18 | 0 | 1 | 6 |
-| 90d | 2026-09-15 | 2 | 6 | 24 | 0 | 2 | 8 |
-| last180d | 2026-06-17 | 2 | 24 | 31 | 2 | 7 | 38 |
-| 360d | 2025-12-19 | 2 | 53 | 33 | 10 | 8 | 65 |
-| last720d | 2024-12-24 | 2 | 76 | 33 | 27 | 15 | 97 |
+| 30d | 2026-11-15 | 0 | 2 | 7 | 0 | 1 | 3 |
+| last60d | 2026-10-16 | 0 | 3 | 16 | 0 | 1 | 8 |
+| 90d | 2026-09-16 | 2 | 7 | 24 | 0 | 2 | 10 |
+| last180d | 2026-06-18 | 2 | 26 | 30 | 2 | 7 | 40 |
+| 360d | 2025-12-20 | 2 | 55 | 32 | 10 | 8 | 67 |
+| last720d | 2024-12-25 | 2 | 78 | 32 | 28 | 14 | 99 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:03:29Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:00:43Z._
