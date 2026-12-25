@@ -14,12 +14,12 @@ x install pgcli
 
 ## Code insight
 
-Total: **14,989** lines of code across **92** files in the top 5 languages.
+Total: **15,019** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 12,330 | 713 | 2,709 | 76 |
-| ReStructuredText | 1,535 | 0 | 487 | 3 |
+| Python | 12,358 | 715 | 2,722 | 76 |
+| ReStructuredText | 1,537 | 0 | 487 | 3 |
 | Json | 631 | 0 | 0 | 1 |
 | Gherkin | 262 | 0 | 42 | 11 |
 | Toml | 114 | 10 | 13 | 1 |
@@ -43,26 +43,44 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.7.1` (2026-09-20)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 13,459 · **Forks**: 621 · **Open issues**: 750 · **Contributors**: 198
+- **Stars**: 13,459 · **Forks**: 623 · **Open issues**: 752 · **Contributors**: 199
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 762 · **Open PRs**: 35 · **Closed issues**: 722 · **Open issues**: 28 · **Commits**: 2471
+- **Releases**: 2 · **Merged PRs**: 763 · **Open PRs**: 37 · **Closed issues**: 722 · **Open issues**: 30 · **Commits**: 2472
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 8 | 0 | 3 | 6 |
-| last60d | 2026-10-25 | 0 | 4 | 16 | 0 | 3 | 9 |
-| 90d | 2026-09-25 | 0 | 6 | 21 | 0 | 3 | 13 |
-| last180d | 2026-06-27 | 2 | 27 | 31 | 2 | 7 | 43 |
-| 360d | 2025-12-29 | 2 | 55 | 33 | 10 | 10 | 70 |
-| last720d | 2025-01-03 | 2 | 78 | 33 | 28 | 16 | 102 |
+| 30d | 2026-11-25 | 0 | 3 | 10 | 0 | 5 | 7 |
+| last60d | 2026-10-26 | 0 | 5 | 18 | 0 | 5 | 10 |
+| 90d | 2026-09-26 | 0 | 7 | 23 | 0 | 5 | 14 |
+| last180d | 2026-06-28 | 2 | 28 | 33 | 2 | 9 | 44 |
+| 360d | 2025-12-30 | 2 | 56 | 35 | 10 | 12 | 71 |
+| last720d | 2025-01-04 | 2 | 79 | 35 | 28 | 18 | 103 |
+
+## Distribution status
+
+Reported by **94** distros on [repology.org](https://repology.org/project/pgcli). **30** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.7.1` | ✅ latest |
+| Debian 14 | `4.7.1` | ✅ latest |
+| Debian 13 | `4.3.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.4.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.0.1` | ⚠️ outdated |
+| Arch | `4.7.1` | ✅ latest |
+| Homebrew | `4.7.1` | ✅ latest |
+| Fedora rawhide | `4.7.1` | ✅ latest |
+| Nix unstable | `4.7.1` | ✅ latest |
+| Void | `4.7.1` | ✅ latest |
+| Alpine edge | `4.7.1` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +91,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:58:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:13:26Z._
