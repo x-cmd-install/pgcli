@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,459 · **Forks**: 623 · **Open issues**: 752 · **Contributors**: 199
+- **Stars**: 13,458 · **Forks**: 622 · **Open issues**: 752 · **Contributors**: 199
 
 ## Totals (cumulative)
 
@@ -57,30 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 10 | 0 | 5 | 7 |
-| last60d | 2026-10-26 | 0 | 5 | 18 | 0 | 5 | 10 |
-| 90d | 2026-09-26 | 0 | 7 | 23 | 0 | 5 | 14 |
-| last180d | 2026-06-28 | 2 | 28 | 33 | 2 | 9 | 44 |
-| 360d | 2025-12-30 | 2 | 56 | 35 | 10 | 12 | 71 |
-| last720d | 2025-01-04 | 2 | 79 | 35 | 28 | 18 | 103 |
-
-## Distribution status
-
-Reported by **94** distros on [repology.org](https://repology.org/project/pgcli). **30** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.7.1` | ✅ latest |
-| Debian 14 | `4.7.1` | ✅ latest |
-| Debian 13 | `4.3.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.4.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.0.1` | ⚠️ outdated |
-| Arch | `4.7.1` | ✅ latest |
-| Homebrew | `4.7.1` | ✅ latest |
-| Fedora rawhide | `4.7.1` | ✅ latest |
-| Nix unstable | `4.7.1` | ✅ latest |
-| Void | `4.7.1` | ✅ latest |
-| Alpine edge | `4.7.1` | ✅ latest |
+| 30d | 2026-11-26 | 0 | 3 | 10 | 0 | 5 | 7 |
+| last60d | 2026-10-27 | 0 | 5 | 18 | 0 | 5 | 10 |
+| 90d | 2026-09-27 | 0 | 7 | 23 | 0 | 5 | 14 |
+| last180d | 2026-06-29 | 2 | 27 | 33 | 2 | 8 | 44 |
+| 360d | 2025-12-31 | 2 | 56 | 35 | 10 | 12 | 71 |
+| last720d | 2025-01-05 | 2 | 79 | 35 | 28 | 18 | 103 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:13:26Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:37:57Z._
