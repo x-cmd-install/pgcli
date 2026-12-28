@@ -14,15 +14,15 @@ x install pgcli
 
 ## Code insight
 
-Total: **15,019** lines of code across **92** files in the top 5 languages.
+Total: **15,029** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 12,358 | 715 | 2,722 | 76 |
-| ReStructuredText | 1,537 | 0 | 487 | 3 |
+| Python | 12,357 | 715 | 2,752 | 76 |
+| ReStructuredText | 1,554 | 0 | 492 | 3 |
 | Json | 631 | 0 | 0 | 1 |
 | Gherkin | 262 | 0 | 42 | 11 |
-| Toml | 114 | 10 | 13 | 1 |
+| Toml | 146 | 9 | 19 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.7.1` (2026-09-20)
-- **Last commit**: 2026-12-24
+- **Latest**: `v4.8.1` (2026-12-27)
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 13,458 · **Forks**: 622 · **Open issues**: 752 · **Contributors**: 199
+- **Stars**: 13,458 · **Forks**: 629 · **Open issues**: 758 · **Contributors**: 201
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 763 · **Open PRs**: 37 · **Closed issues**: 722 · **Open issues**: 30 · **Commits**: 2472
+- **Releases**: 4 · **Merged PRs**: 773 · **Open PRs**: 49 · **Closed issues**: 724 · **Open issues**: 34 · **Commits**: 2482
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 3 | 10 | 0 | 5 | 7 |
-| last60d | 2026-10-27 | 0 | 5 | 18 | 0 | 5 | 10 |
-| 90d | 2026-09-27 | 0 | 7 | 23 | 0 | 5 | 14 |
-| last180d | 2026-06-29 | 2 | 27 | 33 | 2 | 8 | 44 |
-| 360d | 2025-12-31 | 2 | 56 | 35 | 10 | 12 | 71 |
-| last720d | 2025-01-05 | 2 | 79 | 35 | 28 | 18 | 103 |
+| 30d | 2026-11-28 | 2 | 13 | 21 | 2 | 9 | 16 |
+| last60d | 2026-10-29 | 2 | 15 | 30 | 2 | 9 | 19 |
+| 90d | 2026-09-29 | 2 | 17 | 35 | 2 | 9 | 24 |
+| last180d | 2026-07-01 | 4 | 37 | 45 | 4 | 12 | 54 |
+| 360d | 2026-01-02 | 4 | 66 | 47 | 12 | 16 | 81 |
+| last720d | 2025-01-07 | 4 | 89 | 47 | 30 | 21 | 113 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:37:57Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:35Z._
