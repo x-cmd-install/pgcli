@@ -20,7 +20,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   maintainers:
     - daniel@debian.org
     - lhw@ring0.de
@@ -65,21 +65,6 @@
     - omni+alpine@hack.org
   licenses:
     - BSD-3-Clause
-- repo: fedora_40
-  subrepo: updates
-  srcname: pgcli
-  binnames:
-    - pgcli
-    - python3-pgcli+keyring
-  visiblename: pgcli
-  version: 4.2.0
-  origversion: 4.2.0-1.fc40
-  status: outdated
-  summary: CLI for Postgres Database. With auto-completion and syntax highlighting
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
 - repo: alpine_3_19
   subrepo: community
   srcname: pgcli
@@ -230,7 +215,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-r0
-  status: newest
+  status: outdated
   summary: Postgres CLI with autocompletion and syntax highlighting
   maintainers:
     - omni+alpine@hack.org
@@ -243,7 +228,7 @@
   visiblename: pgcli-pyc
   version: 4.7.1
   origversion: 4.7.1-r0
-  status: newest
+  status: outdated
   summary: Precompiled Python bytecode for pgcli
   maintainers:
     - omni+alpine@hack.org
@@ -255,8 +240,8 @@
   binname: pgcli
   visiblename: pgcli
   version: 4.7.1
-  origversion: 4.7.1-r0
-  status: newest
+  origversion: 4.7.1-r1
+  status: outdated
   summary: Postgres CLI with autocompletion and syntax highlighting
   maintainers:
     - omni+alpine@hack.org
@@ -268,8 +253,8 @@
   binname: pgcli-pyc
   visiblename: pgcli-pyc
   version: 4.7.1
-  origversion: 4.7.1-r0
-  status: newest
+  origversion: 4.7.1-r1
+  status: outdated
   summary: Precompiled Python bytecode for pgcli
   maintainers:
     - omni+alpine@hack.org
@@ -280,8 +265,8 @@
   srcname: pgcli
   binname: pgcli
   visiblename: pgcli
-  version: 4.7.1
-  origversion: 4.7.1-1
+  version: 4.8.1
+  origversion: 4.8.1-1
   status: newest
   summary: A command line interface for PostgreSQL with auto-completion and syntax highlighting
   licenses:
@@ -300,6 +285,16 @@
     - BSD
 - repo: blackarch
   srcname: python-pgcli
+  binname: python-pgcli
+  visiblename: python-pgcli
+  version: 4.7.1
+  origversion: 4.7.1-1
+  status: outdated
+  summary: CLI for Postgres Database. With auto-completion and syntax highlighting.
+  licenses:
+    - BSD-3-Clause
+- repo: blackarch
+  srcname: python-pgcli
   binname: python2-pgcli
   visiblename: python2-pgcli
   version: 4.1.0
@@ -308,16 +303,6 @@
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting.
   licenses:
     - BSD
-- repo: blackarch
-  srcname: python-pgcli
-  binname: python-pgcli
-  visiblename: python-pgcli
-  version: 4.7.1
-  origversion: 4.7.1-1
-  status: newest
-  summary: CLI for Postgres Database. With auto-completion and syntax highlighting.
-  licenses:
-    - BSD-3-Clause
 - repo: chocolatey
   binname: pgcli
   visiblename: PGCLI
@@ -361,7 +346,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   maintainers:
     - daniel@debian.org
     - lhw@ring0.de
@@ -375,7 +360,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   maintainers:
     - daniel@debian.org
     - lhw@ring0.de
@@ -396,16 +381,16 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: fedora_41
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: pgcli
   binnames:
     - pgcli
     - python3-pgcli+keyring
   visiblename: pgcli
-  version: 4.0.1
-  origversion: 4.0.1-7.fc41
-  status: legacy
+  version: 4.2.0
+  origversion: 4.2.0-1.fc40
+  status: outdated
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -421,6 +406,21 @@
   version: 4.2.0
   origversion: 4.2.0-1.fc41
   status: outdated
+  summary: CLI for Postgres Database. With auto-completion and syntax highlighting
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: pgcli
+  binnames:
+    - pgcli
+    - python3-pgcli+keyring
+  visiblename: pgcli
+  version: 4.0.1
+  origversion: 4.0.1-7.fc41
+  status: legacy
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -458,21 +458,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: pgcli
-  binnames:
-    - pgcli
-    - python3-pgcli+keyring
-  visiblename: pgcli
-  version: 4.3.0
-  origversion: 4.3.0-5.fc43
-  status: legacy
-  summary: CLI for Postgres Database. With auto-completion and syntax highlighting
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: pgcli
   binnames:
@@ -482,7 +467,22 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1.fc43
-  status: newest
+  status: outdated
+  summary: CLI for Postgres Database. With auto-completion and syntax highlighting
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: pgcli
+  binnames:
+    - pgcli
+    - python3-pgcli+keyring
+  visiblename: pgcli
+  version: 4.3.0
+  origversion: 4.3.0-5.fc43
+  status: legacy
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -514,7 +514,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1.fc44
-  status: newest
+  status: outdated
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -530,7 +530,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1.fc45
-  status: newest
+  status: outdated
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -546,7 +546,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1.fc46
-  status: newest
+  status: outdated
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -558,7 +558,7 @@
   visiblename: databases/py-pgcli
   version: 4.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI for Postgres Database with auto-completion and syntax highlighting
   maintainers:
     - sunpoet@freebsd.org
@@ -589,7 +589,7 @@
 - repo: homebrew
   srcname: pgcli
   visiblename: pgcli
-  version: 4.7.1
+  version: 4.8.1
   origversion: null
   status: newest
   summary: CLI for Postgres with auto-completion and syntax highlighting
@@ -601,7 +601,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   maintainers:
     - daniel@debian.org
     - lhw@ring0.de
@@ -670,7 +670,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   summary: A command line interface for PostgreSQL with auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -681,7 +681,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   summary: A command line interface for PostgreSQL with auto-completion and syntax highlighting
   licenses:
     - BSD-3-Clause
@@ -690,8 +690,8 @@
   srcname: pgcli
   binname: pgcli
   visiblename: pgcli
-  version: 4.7.1
-  origversion: 4.7.1-1
+  version: 4.8.1
+  origversion: 4.8.1-1
   status: newest
   summary: A command line interface for PostgreSQL with auto-completion and syntax highlighting
   licenses:
@@ -777,18 +777,6 @@
   categories:
     - python311Packages
 - repo: nix_stable_25_05
-  srcname: pgcli
-  visiblename: pgcli
-  version: 4.3.0
-  origversion: null
-  status: outdated
-  summary: Command-line interface for PostgreSQL
-  maintainers:
-    - dywedir@gra.red
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_25_05
   srcname: python312Packages.pgcli
   visiblename: python3.12-pgcli
   version: 4.3.0
@@ -802,6 +790,18 @@
     - BSD-3-Clause
   categories:
     - python312Packages
+- repo: nix_stable_25_05
+  srcname: pgcli
+  visiblename: pgcli
+  version: 4.3.0
+  origversion: null
+  status: outdated
+  summary: Command-line interface for PostgreSQL
+  maintainers:
+    - dywedir@gra.red
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: nix_stable_25_05
   srcname: python313Packages.pgcli
   visiblename: python3.13-pgcli
@@ -817,6 +817,17 @@
   categories:
     - python313Packages
 - repo: nix_stable_25_11
+  srcname: pgcli
+  visiblename: pgcli
+  version: 4.3.0
+  origversion: null
+  status: outdated
+  summary: Command-line interface for PostgreSQL
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_11
   srcname: python312Packages.pgcli
   visiblename: python3.12-pgcli
   version: 4.3.0
@@ -829,17 +840,6 @@
     - BSD-3-Clause
   categories:
     - python312Packages
-- repo: nix_stable_25_11
-  srcname: pgcli
-  visiblename: pgcli
-  version: 4.3.0
-  origversion: null
-  status: outdated
-  summary: Command-line interface for PostgreSQL
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - BSD-3-Clause
 - repo: nix_stable_25_11
   srcname: python313Packages.pgcli
   visiblename: python3.13-pgcli
@@ -854,7 +854,7 @@
   categories:
     - python313Packages
 - repo: nix_stable_26_05
-  srcname: python314Packages.pgcli
+  srcname: python313Packages.pgcli
   visiblename: pgcli
   version: 4.4.0
   origversion: null
@@ -865,7 +865,7 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python314Packages
+    - python313Packages
 - repo: nix_stable_26_05
   srcname: pgcli
   visiblename: pgcli
@@ -878,7 +878,7 @@
   licenses:
     - BSD-3-Clause
 - repo: nix_stable_26_05
-  srcname: python313Packages.pgcli
+  srcname: python314Packages.pgcli
   visiblename: pgcli
   version: 4.4.0
   origversion: null
@@ -889,37 +889,24 @@
   licenses:
     - BSD-3-Clause
   categories:
-    - python313Packages
+    - python314Packages
 - repo: nix_stable_26_11
   srcname: pgcli
   visiblename: pgcli
   version: 4.7.1
   origversion: null
-  status: newest
-  summary: Command-line interface for PostgreSQL
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: pgcli
-  binnames:
-    - pgcli
-  visiblename: pgcli
-  version: 2.2.0
-  origversion: 2.2.0-4
   status: outdated
+  summary: Command-line interface for PostgreSQL
   maintainers:
-    - lhw@ring0.de
-  categories:
-    - universe/misc
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: nix_stable_26_11
   srcname: python313Packages.pgcli
   visiblename: pgcli
   version: 4.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line interface for PostgreSQL
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -932,7 +919,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line interface for PostgreSQL
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -941,44 +928,44 @@
   categories:
     - python314Packages
 - repo: nix_unstable
-  srcname: python314Packages.pgcli
+  srcname: python315Packages.pgcli
   visiblename: pgcli
   version: 4.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line interface for PostgreSQL
   maintainers:
     - sandro.jaeckel@gmail.com
   licenses:
     - BSD-3-Clause
   categories:
-    - python314Packages
+    - python315Packages
 - repo: nix_unstable
   srcname: pgcli
   visiblename: pgcli
   version: 4.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line interface for PostgreSQL
   maintainers:
     - sandro.jaeckel@gmail.com
   licenses:
     - BSD-3-Clause
 - repo: nix_unstable
-  srcname: python313Packages.pgcli
+  srcname: python314Packages.pgcli
   visiblename: pgcli
   version: 4.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line interface for PostgreSQL
   maintainers:
     - sandro.jaeckel@gmail.com
   licenses:
     - BSD-3-Clause
   categories:
-    - python313Packages
+    - python314Packages
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: pgcli
   binnames:
     - pgcli
@@ -992,7 +979,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: pgcli
   binnames:
     - pgcli
@@ -1023,7 +1010,7 @@
   srcname: pgcli
   binname: pgcli
   visiblename: pgcli
-  version: 4.7.1
+  version: 4.8.1
   origversion: null
   status: newest
   summary: CLI for Postgres Database. With auto-completion and syntax highlighting.
@@ -1063,7 +1050,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   maintainers:
     - daniel@debian.org
     - lhw@ring0.de
@@ -1073,7 +1060,7 @@
   srcname: pgcli
   binname: pgcli
   visiblename: pgcli
-  version: 4.7.1
+  version: 4.8.1
   origversion: null
   status: newest
   summary: Postgres CLI with autocompletion and syntax highlighting
@@ -1102,6 +1089,19 @@
   visiblename: pgcli
   version: 1.6.0
   origversion: 1.6.0-1
+  status: outdated
+  maintainers:
+    - lhw@ring0.de
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: pgcli
+  binnames:
+    - pgcli
+  visiblename: pgcli
+  version: 2.2.0
+  origversion: 2.2.0-4
   status: outdated
   maintainers:
     - lhw@ring0.de
@@ -1199,7 +1199,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1-1
-  status: newest
+  status: outdated
   maintainers:
     - daniel@debian.org
     - lhw@ring0.de
@@ -1224,7 +1224,7 @@
   visiblename: pgcli
   version: 4.7.1
   origversion: 4.7.1_1
-  status: newest
+  status: outdated
   summary: PostgreSQL CLI with autocompletion and syntax highlighting
   maintainers:
     - joel@beckmeyer.us
