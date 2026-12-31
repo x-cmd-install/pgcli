@@ -43,8 +43,8 @@
   "body": "## What's Changed\n* Add repository-wide agent instructions by @j-bennet in https://github.com/dbcli/pgcli/pull/1706\n* Enable Ruff import sorting (modernize) by @j-bennet in https://github.com/dbcli/pgcli/pull/1709\n* Fix pgcli --version reporting 4.7.1 in 4.8.0 by @tonycoder-hub in https://github.com/dbcli/pgcli/pull/1708\n* Bugfix release 4.8.1 by @j-bennet in https://github.com/dbcli/pgcli/pull/1711\n\n## New Contributors\n* @tonycoder-hub made their first contribution in https://github.com/dbcli/pgcli/pull/1708\n\n**Full Changelog**: https://github.com/dbcli/pgcli/compare/v4.8.0...v4.8.1",
   "reactions": {
     "url": "https://api.github.com/repos/dbcli/pgcli/releases/500003199/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 2,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
