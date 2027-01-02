@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.8.1"
   latestRelease: "v4.8.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:39:08Z
+  collectedAt: 2027-01-02T07:07:33Z
 timeline:
   created: 2014-10-12
   lastCommit: 2027-01-01
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-27
   lastPrerelease: 
 popularity:
-  star: 13463
+  star: 13462
   watcher: 137
-  fork: 636
+  fork: 639
   release: 4
   contributor: 205
-  pullRequest: 939
-  issue: 765
+  pullRequest: 941
+  issue: 766
 language:
   Python: 555564
   Gherkin: 9716
@@ -30,63 +30,63 @@ language:
 totalBytes: 567618
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 27
-    openPR: 18
+    openPR: 19
     closedIssue: 6
     openIssue: 12
     commit: 31
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
     mergedPR: 29
-    openPR: 29
+    openPR: 31
     closedIssue: 6
-    openIssue: 12
+    openIssue: 13
     commit: 34
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 32
-    openPR: 34
+    openPR: 36
     closedIssue: 6
-    openIssue: 12
+    openIssue: 13
     commit: 39
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 4
     mergedPR: 52
-    openPR: 44
+    openPR: 46
     closedIssue: 8
-    openIssue: 15
+    openIssue: 16
     commit: 69
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 4
-    mergedPR: 81
-    openPR: 46
+    mergedPR: 80
+    openPR: 48
     closedIssue: 15
-    openIssue: 19
+    openIssue: 20
     commit: 96
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 4
     mergedPR: 104
-    openPR: 46
+    openPR: 48
     closedIssue: 34
-    openIssue: 24
+    openIssue: 25
     commit: 128
 total:
   release: 4
   mergedPR: 788
-  openPR: 48
+  openPR: 50
   closedIssue: 729
-  openIssue: 36
+  openIssue: 37
   commit: 2497
 ---
 path: /home/runner/.x-repo/github.com/dbcli/pgcli
-collectedAt: 2027-01-01T07:39:10Z
+collectedAt: 2027-01-02T07:07:36Z
 loc:
   Python:
     code: 12413
