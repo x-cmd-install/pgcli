@@ -47,22 +47,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,463 · **Forks**: 636 · **Open issues**: 765 · **Contributors**: 205
+- **Stars**: 13,462 · **Forks**: 639 · **Open issues**: 766 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 788 · **Open PRs**: 48 · **Closed issues**: 729 · **Open issues**: 36 · **Commits**: 2497
+- **Releases**: 4 · **Merged PRs**: 788 · **Open PRs**: 50 · **Closed issues**: 729 · **Open issues**: 37 · **Commits**: 2497
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 27 | 18 | 6 | 12 | 31 |
-| last60d | 2026-11-02 | 2 | 29 | 29 | 6 | 12 | 34 |
-| 90d | 2026-10-03 | 2 | 32 | 34 | 6 | 12 | 39 |
-| last180d | 2026-07-05 | 4 | 52 | 44 | 8 | 15 | 69 |
-| 360d | 2026-01-06 | 4 | 81 | 46 | 15 | 19 | 96 |
-| last720d | 2025-01-11 | 4 | 104 | 46 | 34 | 24 | 128 |
+| 30d | 2026-12-03 | 2 | 27 | 19 | 6 | 12 | 31 |
+| last60d | 2026-11-03 | 2 | 29 | 31 | 6 | 13 | 34 |
+| 90d | 2026-10-04 | 2 | 32 | 36 | 6 | 13 | 39 |
+| last180d | 2026-07-06 | 4 | 52 | 46 | 8 | 16 | 69 |
+| 360d | 2026-01-07 | 4 | 80 | 48 | 15 | 20 | 96 |
+| last720d | 2025-01-12 | 4 | 104 | 48 | 34 | 25 | 128 |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/pgcli). **7** are ✅ on the latest upstream release, **79** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.7.1` | ⚠️ outdated |
+| Debian 14 | `4.7.1` | ⚠️ outdated |
+| Debian 13 | `4.3.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.4.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.0.1` | ⚠️ outdated |
+| Arch | `4.8.1` | ✅ latest |
+| Homebrew | `4.8.1` | ✅ latest |
+| Fedora rawhide | `4.7.1` | ⚠️ outdated |
+| Nix unstable | `4.7.1` | ⚠️ outdated |
+| Void | `4.7.1` | ⚠️ outdated |
+| Alpine edge | `4.7.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.7.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for pgcli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:07:44Z._
